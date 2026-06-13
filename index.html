@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Estilos de Vida Saludable</title>
+    <style>
+        /* Reseteo y Estilos Generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #f0f4f8;
+            font-family: Verdana, sans-serif;
+            color: #333;
+        }
+        #contenedor {
+            margin: 20px auto;
+            width: 800px;
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Cabecera */
+        #cabecera {
+            color: #fff;
+            background-color: #0056b3;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 5px solid #28a745;
+        }
+
+        /* Menú de Pestañas */
+        #menu {
+            background-color: #333;
+            padding: 10px;
+        }
+        #menu ul {
+            list-style: none;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+        #menu ul li a {
+            color: #fff;
+            font-size: 13px;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 6px 10px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+        /* Estilo para la pestaña que está activa/seleccionada */
+        #menu ul li a.activo, #menu ul li a:hover {
+            background-color: #28a745;
+        }
+
+        /* Zona de Contenido */
+        #contenido {
+            padding: 25px;
+        }
+        .introduccion {
+            background-color: #e9ecef;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        /* Pestañas de Contenido (Ocultas por defecto) */
+        .pestana-contenido {
+            display: none;
+        }
+        /* Clase para mostrar la pestaña activa */
+        .pestana-contenido.activa {
+            display: block;
+        }
+
+        /* Títulos y textos internos */
+        h2 {
+            color: #0056b3;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        h3 {
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        p, ul {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        b {
+            color: #d9534f;
+        }
+
+        /* Imágenes */
+        .imagen-proyecto {
+            display: block;
+            max-width: 100%;
+            max-height: 350px;
+            margin: 15px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Pie de página */
+        #pie-pagina {
+            text-align: center;
+            background-color: #222;
+            color: #fff;
+            padding: 12px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="contenedor">
+        
+        <div id="cabecera">
+            <h1>Programa Estilos de Vida Saludable</h1>
+            <p>Amerita 10 esto profe — Bryan y Wiliam</p>
+        </div>
+
+        <div id="menu">
+            <ul>
+                <li><a href="#" class="btn-pestana activo" onclick="cambiarPestana(event, 'tema1')">1. Alimentación</a></li>
+                <li><a href="#" class="btn-pestana" onclick="cambiarPestana(event, 'tema2')">2. Agua</a></li>
+                <li><a href="#" class="btn-pestana" onclick="cambiarPestana(event, 'tema3')">3. Ejercicio</a></li>
+                <li><a href="#" class="btn-pestana" onclick="cambiarPestana(event, 'tema4')">4. Lactancia</a></li>
+                <li><a href="#" class="btn-pestana" onclick="cambiarPestana(event, 'tema5')">5. Milpa</a></li>
+                <li><a href="#" class="btn-pestana" onclick="cambiarPestana(event, 'tema6')">6. Sellos</a></li>
+                <li><a href="#" class="btn-pestana" onclick="cambiarPestana(event, 'tema7')">7. Obesidad</a></li>
+                <li><a href="#" class="btn-pestana" onclick="cambiarPestana(event, 'tema8')">8. Nutrición</a></li>
+            </ul>
+        </div>
+
+        <div id="contenido">
+            
+            <h2>¿De qué trata este programa?</h2>
+            <div class="introduccion">
+                Este programa de la Secretaría de Salud busca que todas las personas aprendan a cuidar su cuerpo mediante pequeñas acciones diarias. Sus tres metas principales son: 
+                <b>Monitorear</b> el peso de las comunidades, <b>educar</b> a las familias para que tomen mejores decisiones al comer, y lograr entornos limpios y sanos.
+            </div>
+
+            <div id="tema1" class="pestana-contenido activa">
+                <h3 style="background-color: #d4edda; color: #155724;">1. Alimentación Correcta</h3>
+                <p>Una alimentación correcta consiste en aprender a comer de forma <b>variada, completa y equilibrada</b> para aportar al cuerpo los nutrientes necesarios.</p>
+                <ul>
+                    <li><b>Verduras y frutas:</b> Deben llenar la mitad de tu plato porque aportan vitaminas.</li>
+                    <li><b>Cereales:</b> Es mejor elegir opciones integrales como la tortilla de maíz o avena.</li>
+                    <li><b>Combinación ideal:</b> Evita freír alimentos con manteca o exceso de aceite.</li>
+                </ul>
+                <img class="imagen-proyecto" src="alimentacion.png" alt="El Plato del Bien Comer">
+            </div>
+
+            <div id="tema2" class="pestana-contenido">
+                <h3 style="background-color: #cce5ff; color: #004085;">2. Consumo de Agua</h3>
+                <p>El agua simple potable es vital para limpiar toxinas y mantener activo nuestro cerebro y cuerpo de forma saludable.</p>
+                <ul>
+                    <li><b>Meta diaria:</b> Tomar de 6 a 8 vasos de agua natural todos los días.</li>
+                    <li><b>Peligro:</b> Las bebidas dulces causan sed, dañan los dientes y provocan diabetes.</li>
+                    <li><b>Consejo:</b> Lleva siempre contigo una botella con agua limpia a la escuela.</li>
+                </ul>
+                <img class="imagen-proyecto" src="agua.png" alt="Jarra de agua">
+            </div>
+
+            <div id="tema3" class="pestana-contenido">
+                <h3 style="background-color: #fff3cd; color: #856404;">3. Actividad Física</h3>
+                <p>Mover el cuerpo ayuda a gastar la energía sobrante y evita que los músculos y el sistema cardíaco se dañen por estar sentados.</p>
+                <ul>
+                    <li><b>Recomendación:</b> Caminar rápido, andar en bicicleta o bailar 30 minutos al día.</li>
+                    <li><b>Jóvenes:</b> Necesitan jugar en movimiento por lo menos 1 hora diaria.</li>
+                    <li><b>Pausas activas:</b> Levántate cada 2 horas a estirarte por 5 minutos.</li>
+                </ul>
+                <img class="imagen-proyecto" src="ejercicio.png" alt="Persona haciendo ejercicio">
+            </div>
+
+            <div id="tema4" class="pestana-contenido">
+                <h3 style="background-color: #e2e3e5; color: #383d41;">4. Lactancia Materna</h3>
+                <p>La leche materna es la primera vacuna natural del bebé, aportando los nutrientes exactos para protegerlo y desarrollarlo.</p>
+                <ul>
+                    <li><b>Primeros 6 meses:</b> El bebé debe tomar únicamente leche materna.</li>
+                    <li><b>Alimentación complementaria:</b> A los 6 meses ya puede probar alimentos sólidos machacados.</li>
+                    <li><b>Sin añadidos:</b> No agregues sal ni azúcar a las papillas del bebé.</li>
+                </ul>
+                <img class="imagen-proyecto" src="lactancia.png" alt="Lactancia materna">
+            </div>
+
+            <div id="tema5" class="pestana-contenido">
+                <h3 style="background-color: #f8d7da; color: #721c24;">5. Cultura Alimentaria Tradicional (La Milpa)</h3>
+                <p>La Dieta de la Milpa rescata los productos locales de nuestra tierra, demostrando que comer sano es económico y delicioso.</p>
+                <ul>
+                    <li><b>Base mexicana:</b> Consumir frijoles, maíz, calabaza, chile y nopales.</li>
+                    <li><b>Súper combinación:</b> Frijol con tortilla crea una proteína tan buena como la carne.</li>
+                    <li><b>Evitar:</b> Alimentos capeados o preparados con exceso de manteca.</li>
+                </ul>
+                <img class="imagen-proyecto" src="milpa.png" alt="Dieta de la milpa">
+            </div>
+
+            <div id="tema6" class="pestana-contenido">
+                <h3 style="background-color: #e2e3e5; color: #383d41;">6. Etiquetado Nutricional</h3>
+                <p>Los sellos negros en forma de octágono te advierten de manera directa si un producto empaquetado es dañino antes de comprarlo.</p>
+                <ul>
+                    <li><b>Los sellos:</b> Indican exceso de calorías, azúcares, sodio o grasas saturadas.</li>
+                    <li><b>Regla de oro:</b> Entre menos sellos negros tenga un producto, es más saludable.</li>
+                    <li><b>Niños:</b> Evita darles productos con leyendas de "Contiene cafeína o edulcorantes".</li>
+                </ul>
+                <img class="imagen-proyecto" src="sellos.png" alt="Sellos de advertencia">
+            </div>
+
+            <div id="tema7" class="pestana-contenido">
+                <h3 style="background-color: #f8d7da; color: #721c24;">7. Sobrepeso y Obesidad</h3>
+                <p>El exceso de grasa corporal cansa al corazón y daña las arterias, siendo el principal detonante de enfermedades crónicas.</p>
+                <ul>
+                    <li><b>Consecuencias:</b> Causa diabetes, presión alta y dolores severos en las rodillas.</li>
+                    <li><b>Prevención:</b> Pésate al mes, mide tu cintura y reduce el tamaño de tus porciones.</li>
+                </ul>
+                <img class="imagen-proyecto" src="obesidad.png" alt="Control de peso">
+            </div>
+
+            <div id="tema8" class="pestana-contenido">
+                <h3 style="background-color: #d1ecf1; color: #0c5460;">8. Desnutrición e Higiene</h3>
+                <p>La falta de vitaminas baja las defensas del cuerpo. Mantener la limpieza al preparar comida evita infecciones que empeoren la nutrición.</p>
+                <ul>
+                    <li><b>Higiene vital:</b> Lavarse las manos y desinfectar perfectamente frutas y verduras.</li>
+                    <li><b>Anemia:</b> Se combate comiendo alimentos ricos en hierro como las hojas verdes y lentejas.</li>
+                    <li><b>Menos sal:</b> Reduce la sal al cocinar para proteger tu presión arterial.</li>
+                </ul>
+                <img class="imagen-proyecto" src="nutricion.png" alt="Higiene y nutrición">
+            </div>
+
+        </div>
+
+        <div id="pie-pagina">
+            &copy; 2026 — Wilirex CHan Cih y Bryan  Carrillo Moo 602.
+        </div>
+
+    </div>
+
+    <script>
+        function cambiarPestana(evento, idTema) {
+            evento.preventDefault(); // Evita que la página salte al dar clic
+            
+            // 1. Ocultar todos los contenidos de las pestañas
+            let contenidos = document.getElementsByClassName("pestana-contenido");
+            for (let i = 0; i < contenidos.length; i++) {
+                contenidos[i].classList.remove("activa");
+            }
+            
+            // 2. Quitar el color verde ('activo') de todos los botones del menú
+            let botones = document.getElementsByClassName("btn-pestana");
+            for (let i = 0; i < botones.length; i++) {
+                botones[i].classList.remove("activo");
+            }
+            
+            // 3. Mostrar la pestaña seleccionada y pintar su botón de verde
+            document.getElementById(idTema).classList.add("activa");
+            evento.currentTarget.classList.add("activo");
+        }
+    </script>
+
+</body>
+</html>
